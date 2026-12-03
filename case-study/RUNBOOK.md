@@ -6,12 +6,12 @@ Live app: https://ms-rag-studio-muradsiddiqui.vercel.app · Backend: Railway (Ho
 ## The one thing that can silently break the demo: the workspace
 
 The Studio library is keyed to a per-browser workspace ID (localStorage key `msrag-workspace`).
-The case-study documents (MBO excerpt, 71 chunks + floor plan, 1 chunk) live in workspace **`building-codes-demo`**.
+The case-study documents (MBO excerpt, 71 chunks + floor plan, 1 chunk) live in workspace **`henn-case-study`**.
 A browser that has never set this ID shows an EMPTY library. Prepare the exact browser/profile you will present from:
 
 1. Open the Studio page in the demo browser.
-2. Open DevTools → Console and run: `localStorage.setItem('msrag-workspace', 'building-codes-demo')`
-3. Reload the page. The library must show: `MBO-Auszug-Gebaeudeklassen-Brandschutz.pdf` and `Grundriss-Erdgeschoss.png`.
+2. Open DevTools → Console and run: `localStorage.setItem('msrag-workspace', 'henn-case-study')`
+3. Reload the page. The library must show `MBO-Auszug-Gebaeudeklassen-Brandschutz.pdf` and `Grundriss-Erdgeschoss.png` (plus the full MBO and the door-rules text in the same workspace).
 4. Leave that tab open. Do not clear browser data afterwards.
 
 Fallback if the library is empty and there is no time: re-upload the two files from `case-study/` in this repo (upload takes ~45 s for the PDF, ~2 min for the plan image).

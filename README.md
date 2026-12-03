@@ -141,7 +141,7 @@ Private project · © Murad Siddiqui
 
 An example use case for the Studio: building-code research, chosen because the domain is demanding. It stresses two hard problems: **completeness instead of top-k** (for "list all" questions, a top-5 answer is dangerous) and **rules that live in structured lists and drawings**, not only in prose.
 
-The Studio workspace `building-codes-demo` is preloaded with an excerpt of the official Musterbauordnung (MBO) — § 2 (Gebäudeklassen) and §§ 26–39 (Brandschutz, Rettungswege) — plus a ground-floor plan whose 9 doors (D1–D9) are numbered but deliberately carry no fire ratings, so every rating in an answer must come from the code:
+The Studio workspace `henn-case-study` is preloaded with an excerpt of the official Musterbauordnung (MBO) — § 2 (Gebäudeklassen) and §§ 26–39 (Brandschutz, Rettungswege) — plus a ground-floor plan whose 9 doors (D1–D9) are numbered but deliberately carry no fire ratings, so every rating in an answer must come from the code:
 
 ![Ground-floor plan used in the case study](case-study/Grundriss-Erdgeschoss.png)
 
@@ -165,7 +165,7 @@ All demo files are in the [`case-study/`](case-study/) folder:
 
 1. Open the live Studio: https://ms-rag-studio-muradsiddiqui.vercel.app/studio
 2. Open the browser console (Mac: Cmd+Option+J, Windows: Ctrl+Shift+J).
-3. Paste this line and press Enter: `localStorage.setItem('msrag-workspace', 'building-codes-demo')`
+3. Paste this line and press Enter: `localStorage.setItem('msrag-workspace', 'henn-case-study')`
 4. Reload the page — the library now shows the building-code corpus.
 5. Select **Multimodal**, tick the excerpt PDF and the plan, and ask: "Welche Türen in diesem Grundriss müssen feuerhemmend oder rauchdicht sein?"
 
