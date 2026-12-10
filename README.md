@@ -129,6 +129,13 @@ See `backend/.env.example` and `frontend/.env.example`. Do not commit secrets.
 | `MSRAG_EMBED_MODEL` | Default `BAAI/bge-small-en-v1.5` |
 | `MSRAG_GEMINI_API_KEY` | Image descriptions |
 | `MSRAG_VISION_PROVIDER` | `auto` \| `gemini` \| `groq` |
+| `MSRAG_GROQ_CHAT_MODEL` | Chat + planning model, default `openai/gpt-oss-120b` |
+| `MSRAG_GROQ_FAST_MODEL` | Fast model, default `openai/gpt-oss-20b` |
+| `MSRAG_GROQ_VISION_MODEL` | Groq vision model, default `meta-llama/llama-4-scout-17b-16e-instruct` |
+| `MSRAG_GEMINI_VISION_MODEL` | Primary Gemini vision model, default `gemini-3.8-flash` |
+| `MSRAG_GEMINI_VISION_FALLBACKS` | Comma-separated Gemini vision fallbacks |
+| `MSRAG_LOW_EVIDENCE_THRESHOLD` | Soft flag only, not a retrieval cutoff; default `0.68` |
+| `MSRAG_COLLECTION` | Qdrant collection, default `msrag_chunks` |
 | `NEXT_PUBLIC_API_URL` | Browser → API base URL |
 
 ---
