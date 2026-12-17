@@ -91,9 +91,19 @@ npm install && npm run dev
 
 Open [http://localhost:3000](http://localhost:3000). Wait until `GET /health` shows `model_ready: true` before uploading.
 
+Leave `NEXT_PUBLIC_API_URL` unset for local development: the Next.js
+rewrite then proxies browser requests to `http://localhost:8000` via
+`/backend/*` (see `frontend/.env.example`). Set it only in production,
+to the public HTTPS URL of the backend.
+
 ```bash
-docker compose up -d   # optional local Qdrant / n8n
+docker compose up -d   # optional local Qdrant (6333) / n8n (5678)
 ```
+
+To use the local Qdrant instead of Qdrant Cloud, set
+`MSRAG_QDRANT_URL=http://localhost:6333` in `backend/.env` and leave
+`MSRAG_QDRANT_API_KEY` empty. The backend default for the URL is empty,
+so the local container is not picked up automatically.
 
 ---
 
